@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BLOB Memecoin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(#0b1c2d, #020814);
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 40px 20px;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 16px;
+    }
+    .box {
+      background: rgba(255,255,255,0.05);
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 16px;
+      max-width: 800px;
+    }
+    a {
+      color: #00ffd5;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      padding: 20px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      background: #00ffd5;
+      color: black;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🫧 BLOB MEMECOIN</h1>
+  <p>The cutest memecoin on Solana.</p>
+</header>
+
+<div class="box">
+  <img src="blob.png" alt="BLOB">
+</div>
+
+<div class="box">
+  <h2>Tokenomics</h2>
+  <p>Total Supply: <b>100,000,000 BLOB</b></p>
+  <p>Creator: <b>2%</b></p>
+  <p>Locked: <b>98%</b></p>
+  <p>Zero utility. Just vibes.</p>
+</div>
+
+<div class="box">
+  <h2>Marketing Fund</h2>
+  <p>Goal: <b>50 SOL</b></p>
+  <p>10% goes to the team at the end</p>
+  <p>
+    Donate SOL:<br>
+    <a href="https://solscan.io/account/5pY4GkutoQwe1DrqtBVx8L7GaosJz251JqfhcxmzJc5b" target="_blank">
+      View Wallet
+    </a>
+  </p>
+</div>
+
+<div class="box">
+  <h2>Community</h2>
+  <a class="btn" href="https://x.com/blobustar" target="_blank">X / Twitter</a>
+  <a class="btn" href="https://t.me/blobustar" target="_blank">Telegram</a>
+</div>
+
+<footer>
+  BLOB is a memecoin for entertainment only. No financial promise.
+</footer>
+
+</body>
+</html>
